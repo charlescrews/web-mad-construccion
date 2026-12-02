@@ -2,8 +2,8 @@
 key: servicios
 title: Servicios
 nav: 10
-seo_title: Alicatados, solados y reformas en Loja | MAD Construcción
-description: Alicatado de cocinas y baños, suelos de interior y terrazas, reformas, tabiques y tejados en Loja, Granada y Málaga. Presupuesto gratis por WhatsApp.
+seo_title: Alicatados, solados y gran formato en Loja | MAD Construcción
+description: Alicatado de cocinas y baños, porcelánico de gran formato, suelos y terrazas, reformas y tejados en Loja, Granada y Málaga. Presupuesto gratis.
 ---
 
 Llevamos más de 20 años en el sector. Somos especialistas en alicatados y solados, y hacemos también reformas en general. Si tu trabajo no aparece aquí, pregúntanos.
@@ -39,6 +39,12 @@ Los remates marcan la diferencia: cantos, rodapiés, esquinas, juntas y el encue
 
 Es lo que se ve cada día cuando la obra ya está terminada.
 :::
+
+## Porcelánico de gran formato
+
+Colocamos piezas grandes de porcelánico en paredes, suelos y escaleras, también en imitación mármol y en terrazas. Con piezas grandes hay menos juntas, y para que queden planas usamos sistema de nivelación.
+
+Mira [obras de gran formato](@trabajos#porcelanico-de-gran-formato), con un antes y después de principio a fin.
 
 ## Dónde trabajamos
 

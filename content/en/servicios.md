@@ -3,8 +3,8 @@ key: servicios
 slug: services
 title: Services
 nav: 10
-seo_title: Wall tiling, flooring and renovation in Loja | MAD Construcción
-description: Kitchen and bathroom wall tiling, indoor and terrace floors, renovations, partition walls and roofs in Loja, Granada and Málaga. Free quotes on WhatsApp.
+seo_title: Wall tiling, flooring and large format in Loja | MAD Construcción
+description: Kitchen and bathroom tiling, large-format porcelain, indoor and terrace floors, renovations and roofs in Loja, Granada and Málaga. Free quotes.
 ---
 
 We have over 20 years in the trade. We specialise in wall and floor tiling, and we also take on general renovation work. If your job isn't listed here, just ask.
@@ -40,6 +40,12 @@ The finishing touches make the difference: edges, skirting, corners, grout lines
 
 It's what you see every day once the work is done.
 :::
+
+## Large-format porcelain
+
+We lay large porcelain pieces on walls, floors and stairs, including marble effect and on terraces. Large pieces mean fewer joints, and we use a levelling system so they sit flat.
+
+See our [large-format projects](@trabajos#large-format-porcelain), including a full before and after.
 
 ## Where we work
 

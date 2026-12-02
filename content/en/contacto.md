@@ -5,7 +5,7 @@ title: Request a quote
 nav_title: Contact
 nav: 40
 barra_movil: false
-seo_title: Request a quote | Miguel Ángel Díaz Construcción
+seo_title: Free tiling and flooring quote | MAD Construcción
 description: Get a quote for wall tiling, floor tiling or renovation work in Loja, Granada, Málaga and nearby. Fill in what you know and send it on WhatsApp.
 ---
 

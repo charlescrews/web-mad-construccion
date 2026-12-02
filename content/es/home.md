@@ -81,10 +81,10 @@ Fotos de obras nuestras. [Ver todos los trabajos](@trabajos)
 
 Porcelánico de gran formato en exterior.
 
-### Pasillo
-![Pasillo con suelo nuevo de porcelánico claro en piezas grandes](/img/obras/pasillo-suelo-porcelanico.webp)
+### Escalera
+![Pared de una escalera alicatada con porcelánico de gran formato imitación mármol, con las cuñas de nivelación](/img/obras/escalera-gran-formato-imitacion-marmol.webp)
 
-Suelo de porcelánico claro en piezas grandes.
+Gran formato imitación mármol.
 
 ### Baño
 ![Baño alicatado con azulejo metro blanco, con la bañera ya colocada](/img/obras/bano-azulejo-metro-banera.webp)

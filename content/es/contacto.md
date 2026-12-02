@@ -4,7 +4,7 @@ title: Pide presupuesto
 nav_title: Contacto
 nav: 40
 barra_movil: false
-seo_title: Pide presupuesto | Miguel Ángel Díaz Construcción
+seo_title: Presupuesto gratis de alicatado y solado | MAD Construcción
 description: Pide presupuesto de alicatado, solado o reforma en Loja, Granada, Málaga y alrededores. Rellena lo que sepas y mándalo por WhatsApp, o llámanos al 652 94 52 14.
 ---
 

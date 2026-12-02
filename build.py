@@ -1095,6 +1095,13 @@ def render_body(body: str, lang: str, page_url: str = "") -> str:
     rest = body[pos:]
     if rest.strip():
         parts.append(f'<section class="section prose wrap">{responsive_all(md(rest, lang))}</section>')
+    # Cada bloque se convierte por separado: dos «### Antes» en bloques distintos darían el mismo id. Se numeran (antes-2…).
+    vistos = {}
+    def unico(m_):
+        base = m_.group(2)
+        vistos[base] = vistos.get(base, 0) + 1
+        return m_.group(0) if vistos[base] == 1 else f'{m_.group(1)}id="{base}-{vistos[base]}"'
+    parts = [re.sub(r'(<h[1-6][^>]*?\s)id="([^"]+)"', unico, part) for part in parts]
     for i, part in enumerate(parts):
         if part.startswith(INDICE):
             enlaces = [(hid, re.sub(r"<[^>]+>", "", txt).strip()) for later in parts[i + 1:] if not later.startswith('<section class="cta')
@@ -1327,6 +1334,10 @@ def org_jsonld(lang: str) -> dict:
         d["address"] = CO["address"]
     if CO.get("area_served"):
         d["areaServed"] = [{"@type": "City", "name": a} for a in CO["area_served"]]
+    if CO.get("services"):
+        # Lo que hace el negocio, para buscadores y asistentes («¿quién coloca gran formato en Loja?»). Sin precios.
+        d["hasOfferCatalog"] = {"@type": "OfferCatalog", "name": "Servicios",
+                                "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": n}} for n in CO["services"]]}
     if CO.get("opening_hours"):
         d["openingHours"] = CO["opening_hours"]
     same = [u for u in CO.get("social", {}).values() if u]

@@ -2,8 +2,8 @@
 key: trabajos
 title: Trabajos
 nav: 20
-seo_title: Trabajos de alicatado, solado y reformas | MAD Construcción
-description: Fotos de cocinas, baños, suelos, terrazas, tejados y tabiques hechos por Miguel Ángel Díaz en Loja, Granada y Málaga. Mira el resultado y pide presupuesto.
+seo_title: Obras de alicatado, solado y gran formato | MAD Construcción
+description: Fotos de cocinas, baños, porcelánico de gran formato, suelos, terrazas y tejados de Miguel Ángel Díaz en Loja, Granada y Málaga. Antes y después reales.
 ---
 
 Fotos de nuestras obras, algunas durante el trabajo y otras terminadas. Pulsa una foto para verla en grande.
@@ -31,6 +31,63 @@ Paredes preparadas y primeras piezas nuevas.
 
 Alicatado en porcelánico gris de gran formato.
 
+:::
+
+:::cards comparar
+## Una reforma en gran formato, de principio a fin
+
+La misma estancia antes, durante y después: paredes y suelo en porcelánico de gran formato.
+
+### Antes
+![Estancia antes de la reforma, con las paredes picadas y el suelo antiguo de barro](/img/obras/reforma-gran-formato-antes.webp)
+
+Paredes picadas y suelo antiguo.
+
+### Durante
+![La misma estancia con las paredes ya alicatadas en gran formato y las cuñas de nivelación puestas](/img/obras/reforma-gran-formato-durante.webp)
+
+Paredes alicatadas, con nivelación.
+
+### Después
+![La misma estancia terminada, con el suelo y las paredes en porcelánico claro de gran formato](/img/obras/reforma-gran-formato-despues.webp)
+
+Suelo y paredes en gran formato.
+:::
+
+:::cards galeria
+## Porcelánico de gran formato
+
+Piezas grandes de porcelánico en paredes, suelos y escaleras, colocadas con sistema de nivelación para que queden planas.
+
+### Escalera
+![Pared de una escalera alicatada con porcelánico de gran formato imitación mármol, con las cuñas de nivelación](/img/obras/escalera-gran-formato-imitacion-marmol.webp)
+
+Porcelánico imitación mármol.
+
+### Escalera en obra
+![Escalera durante la obra: piezas de gran formato recién colocadas y cemento cola peinado en la pared](/img/obras/escalera-gran-formato-cemento-cola.webp)
+
+Cemento cola peinado y nivelación.
+
+### Pared imitación mármol
+![Pared alicatada con piezas de gran formato imitación mármol blanco, con las cuñas de nivelación](/img/obras/pared-gran-formato-imitacion-marmol.webp)
+
+Con las cuñas de nivelación puestas.
+
+### Suelo del salón
+![Suelo de un salón recién colocado en gran formato, con las cuñas de nivelación por el suelo](/img/obras/salon-suelo-gran-formato-nivelacion.webp)
+
+Recién colocado, con nivelación.
+
+### Suelo y escalón
+![Suelo y escalón terminados en porcelánico claro de gran formato, con las paredes alicatadas](/img/obras/reforma-gran-formato-despues-escalon.webp)
+
+Suelo, escalón y paredes.
+
+### Baño
+![Suelo de un baño en porcelánico de gran formato, con el plato de ducha ya colocado](/img/obras/bano-suelo-gran-formato-plato-ducha.webp)
+
+Suelo en gran formato junto al plato de ducha.
 :::
 
 :::cards galeria

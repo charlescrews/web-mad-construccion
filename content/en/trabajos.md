@@ -3,8 +3,8 @@ key: trabajos
 slug: our-work
 title: Our work
 nav: 20
-seo_title: Tiling, flooring and renovation projects | MAD Construcción
-description: Photos of kitchens, bathrooms, floors, terraces, roofs and partition walls by Miguel Ángel Díaz in Loja, Granada and Málaga. See the results and ask for a quote.
+seo_title: Tiling, flooring and large-format projects | MAD Construcción
+description: Photos of kitchens, bathrooms, large-format porcelain, floors, terraces and roofs by Miguel Ángel Díaz in Loja, Granada and Málaga. Real before and after.
 ---
 
 Photos of our projects, some during the work and some finished. Tap a photo to see it full size.
@@ -32,6 +32,63 @@ Walls prepared and first new tiles.
 
 Large-format grey porcelain wall tiles.
 
+:::
+
+:::cards comparar
+## A large-format renovation, start to finish
+
+The same room before, during and after: walls and floor in large-format porcelain.
+
+### Before
+![Room before the renovation, with the walls stripped back and the old terracotta floor](/img/obras/reforma-gran-formato-antes.webp)
+
+Stripped walls and old floor.
+
+### During
+![The same room with the walls already tiled in large format and the levelling clips in place](/img/obras/reforma-gran-formato-durante.webp)
+
+Walls tiled, with levelling.
+
+### After
+![The same room finished, with the floor and walls in light large-format porcelain](/img/obras/reforma-gran-formato-despues.webp)
+
+Floor and walls in large format.
+:::
+
+:::cards galeria
+## Large-format porcelain
+
+Large porcelain pieces on walls, floors and stairs, laid with a levelling system so they sit flat.
+
+### Staircase
+![Staircase wall tiled with large-format marble-effect porcelain, with the levelling clips](/img/obras/escalera-gran-formato-imitacion-marmol.webp)
+
+Marble-effect porcelain.
+
+### Staircase in progress
+![Staircase during the work: large-format pieces just laid and combed adhesive on the wall](/img/obras/escalera-gran-formato-cemento-cola.webp)
+
+Combed adhesive and levelling.
+
+### Marble-effect wall
+![Wall tiled with large-format white marble-effect pieces, with the levelling clips](/img/obras/pared-gran-formato-imitacion-marmol.webp)
+
+With the levelling clips in place.
+
+### Living room floor
+![Living room floor just laid in large format, with the levelling clips on the floor](/img/obras/salon-suelo-gran-formato-nivelacion.webp)
+
+Just laid, with levelling.
+
+### Floor and step
+![Floor and step finished in light large-format porcelain, with the walls tiled](/img/obras/reforma-gran-formato-despues-escalon.webp)
+
+Floor, step and walls.
+
+### Bathroom
+![Bathroom floor in large-format porcelain, with the shower tray already fitted](/img/obras/bano-suelo-gran-formato-plato-ducha.webp)
+
+Large-format floor next to the shower tray.
 :::
 
 :::cards galeria

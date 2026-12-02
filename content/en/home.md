@@ -81,10 +81,10 @@ Photos of our projects. [See all our work](@trabajos)
 
 Large-format porcelain outdoors.
 
-### Hallway
-![Hallway with a new floor of light large porcelain tiles](/img/obras/pasillo-suelo-porcelanico.webp)
+### Staircase
+![Staircase wall tiled with large-format marble-effect porcelain, with the levelling clips](/img/obras/escalera-gran-formato-imitacion-marmol.webp)
 
-Light porcelain floor in large tiles.
+Large-format marble effect.
 
 ### Bathroom
 ![Bathroom tiled with white metro tiles, with the bath already fitted](/img/obras/bano-azulejo-metro-banera.webp)

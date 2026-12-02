@@ -151,7 +151,7 @@ class Generacion(unittest.TestCase):
         cfg = json.loads((s.dir / "site.json").read_text(encoding="utf-8"))
         cfg["company"].update({"address": "Calle Mayor 1, 18300 Loja (Granada)", "alternate_name": ["Demo"],
                                "schema_address": {"addressLocality": "Loja", "postalCode": "18300"},
-                               "area_served": ["Loja", "Granada"]})
+                               "area_served": ["Loja", "Granada"], "services": ["Alicatado"]})
         (s.dir / "site.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
         code, out = s.build()
         self.assertEqual(code, 0, out)
@@ -160,6 +160,7 @@ class Generacion(unittest.TestCase):
         self.assertNotIn("Calle Mayor", json.dumps(ld))  # la calle solo en el aviso legal
         self.assertEqual(ld["areaServed"], [{"@type": "City", "name": "Loja"}, {"@type": "City", "name": "Granada"}])
         self.assertEqual(ld["alternateName"], ["Demo"])
+        self.assertEqual(ld["hasOfferCatalog"]["itemListElement"], [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Alicatado"}}])
 
     def test_piezas_con_cifra_grande(self):
         home = PORTADA.replace(":::cards oscuro\n## Qué hacemos\n\n", ":::cards piezas\n").replace("### Alicatados", "### 20+").replace("### Solados", "### Por escrito")
@@ -197,6 +198,12 @@ class Generacion(unittest.TestCase):
         self.assertEqual(code, 0, out)
         h = s.read("index.html")
         self.assertIn('<video controls muted playsinline preload="none" poster="/video/obra.webp" width="478" height="850" aria-label="Vídeo: solando un pasillo" data-sin-voz><source src="/video/obra.mp4" type="video/mp4"></video>', h)
+
+    def test_ids_de_titulos_unicos_en_la_pagina(self):
+        home = PORTADA + "\n:::cards galeria\n## Otra\n\n### Alicatados\nTexto.\n:::\n"
+        h = self.build_ok(home=home).read("index.html")
+        self.assertEqual(h.count('id="alicatados"'), 1)
+        self.assertIn('id="alicatados-2"', h)
 
     def test_barra_movil_con_llamar_y_whatsapp(self):
         co = {**_company(), "whatsapp": "+34 600 000 002"}
