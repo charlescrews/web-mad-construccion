@@ -91,6 +91,32 @@ Suelo en gran formato junto al plato de ducha.
 :::
 
 :::cards galeria
+## Un baño en imitación mármol
+
+Paredes en porcelánico de gran formato imitación mármol, hornacina a juego y suelo en piezas grandes.
+
+### Pared de la ducha
+![Pared de un baño alicatada con porcelánico de gran formato imitación mármol, con las tomas de agua preparadas](/img/obras/bano-gran-formato-imitacion-marmol-pared.webp)
+
+Piezas grandes con la veta continua.
+
+### Hornacina y ventana
+![Baño con la pared de la ducha en imitación mármol y una hornacina revestida a juego junto a la ventana](/img/obras/bano-gran-formato-hornacina-ventana.webp)
+
+Hornacina revestida a juego.
+
+### Suelo y plato de ducha
+![Suelo del baño en porcelánico gris de gran formato, con el plato de ducha colocado y protegido](/img/obras/bano-gran-formato-suelo-plato-ducha.webp)
+
+Suelo en gran formato hasta el plato.
+
+### Otra vista
+![La misma pared de imitación mármol vista con la luz de obra, con las vetas grises de las piezas grandes](/img/obras/bano-gran-formato-imitacion-marmol-detalle.webp)
+
+La misma pared, con la luz de obra.
+:::
+
+:::cards galeria
 ## Cocinas y baños
 
 Porcelánico de gran formato, azulejo metro, lavaderos y baños.

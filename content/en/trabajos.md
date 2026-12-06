@@ -92,6 +92,32 @@ Large-format floor next to the shower tray.
 :::
 
 :::cards galeria
+## A marble-effect bathroom
+
+Walls in large-format marble-effect porcelain, a matching niche and a floor in large pieces.
+
+### Shower wall
+![Bathroom wall tiled with large-format marble-effect porcelain, with the water outlets ready](/img/obras/bano-gran-formato-imitacion-marmol-pared.webp)
+
+Large pieces with continuous veining.
+
+### Niche and window
+![Bathroom with the shower wall in marble effect and a matching tiled niche next to the window](/img/obras/bano-gran-formato-hornacina-ventana.webp)
+
+Niche tiled to match.
+
+### Floor and shower tray
+![Bathroom floor in large-format grey porcelain, with the shower tray fitted and protected](/img/obras/bano-gran-formato-suelo-plato-ducha.webp)
+
+Large-format floor up to the tray.
+
+### Another view
+![The same marble-effect wall seen under work lights, with the grey veining of the large pieces](/img/obras/bano-gran-formato-imitacion-marmol-detalle.webp)
+
+The same wall, under work lights.
+:::
+
+:::cards galeria
 ## Kitchens and bathrooms
 
 Large-format porcelain, metro tiles, utility rooms and bathrooms.
