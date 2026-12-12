@@ -50,6 +50,7 @@ def enlaces(h):
     h = re.sub(r'\s(srcset|sizes)="[^"]*"', "", h)
     # La ruta original se guarda en data-src: los estilos que dependen de ella (img[src*="/iconos/"]) siguen valiendo.
     h = re.sub(r'src="(/[^"]+\.(?:svg|webp|png|jpg))"', lambda m: f'data-src="{m.group(1)}" src="{data_uri(variante_ligera(m.group(1)))}"', h)
+    h = re.sub(r'<script type="module" src="https://static\.cloudflareinsights\.com/[^"]*"[^>]*></script>\n?', "", h)  # la vista previa no cuenta visitas
     h = re.sub(r'poster="(/[^"]+)"', lambda m: f'poster="{data_uri(m.group(1))}"', h)
     def video(m):
         VIDEOS.setdefault(m.group(1), data_uri(m.group(1)))

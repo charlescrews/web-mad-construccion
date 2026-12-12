@@ -10,10 +10,29 @@
     "legal_name": "Miguel Ángel Díaz García (MAD1973 Construcción)",
     "cif": "74634484J",
     "address": "Calle Carmen de los Ángeles 6, 2º A, 18300 Loja (Granada)",
-    "alternate_name": ["MAD Construcción", "MAD1973 Construcción"],
-    "schema_address": {"addressLocality": "Loja", "postalCode": "18300", "addressRegion": "Granada", "addressCountry": "ES"},
-    "area_served": ["Loja", "Granada", "Málaga"],
-    "services": ["Alicatado de cocinas y baños", "Solado de interior y exterior", "Porcelánico de gran formato", "Reformas en general", "Tejados e impermeabilización", "Tabiques de ladrillo y pladur"],
+    "alternate_name": [
+      "MAD Construcción",
+      "MAD1973 Construcción"
+    ],
+    "schema_address": {
+      "addressLocality": "Loja",
+      "postalCode": "18300",
+      "addressRegion": "Granada",
+      "addressCountry": "ES"
+    },
+    "area_served": [
+      "Loja",
+      "Granada",
+      "Málaga"
+    ],
+    "services": [
+      "Alicatado de cocinas y baños",
+      "Solado de interior y exterior",
+      "Porcelánico de gran formato",
+      "Reformas en general",
+      "Tejados e impermeabilización",
+      "Tabiques de ladrillo y pladur"
+    ],
     "email": "migueldiga1973@gmail.com",
     "phone": "+34 652 94 52 14",
     "whatsapp": "+34652945214",
@@ -99,7 +118,8 @@
     "meta_pixel": "",
     "politica_actualizada": "",
     "remarketing": false,
-    "note": "Medición de campañas (skill medicion-campanas-cliente). ga4: G-XXXXXXX; google_ads: AW-XXXXXXXXX; meta_pixel: id numérico. Con cualquiera de ellos se activa el aviso de cookies (static/consent.js), la política de cookies y «Configurar cookies» en el pie; nada se carga sin aceptar. politica_actualizada: fecha en que se revisó la política de cookies con el cliente. remarketing (true/false, skill campanas-ads-cliente): mostrar anuncios a quien visitó la web; cambia el aviso, la política de cookies y la privacidad, y vuelve a preguntar a quien ya había aceptado la publicidad."
+    "cloudflare": "a9d3111cf24d4293be1e5a6a9c2eda30",
+    "note": "Medición de campañas (skill medicion-campanas-cliente). ga4: G-XXXXXXX; google_ads: AW-XXXXXXXXX; meta_pixel: id numérico. Con cualquiera de ellos se activa el aviso de cookies (static/consent.js), la política de cookies y «Configurar cookies» en el pie; nada se carga sin aceptar. politica_actualizada: fecha en que se revisó la política de cookies con el cliente. remarketing (true/false, skill campanas-ads-cliente): mostrar anuncios a quien visitó la web; cambia el aviso, la política de cookies y la privacidad, y vuelve a preguntar a quien ya había aceptado la publicidad. cloudflare: token de Cloudflare Web Analytics (32 caracteres) para contar visitas sin cookies; no activa el aviso de cookies; añadir Cloudflare a privacidad.encargados con sus dominios."
   },
   "crm": {
     "boletin": "",
@@ -120,6 +140,16 @@
         "nombre": "GitHub Pages (GitHub, Inc.)",
         "pais": "EE. UU.",
         "garantia": "Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo"
+      },
+      {
+        "servicio": "medicion",
+        "nombre": "Cloudflare Web Analytics (Cloudflare, Inc.)",
+        "pais": "EE. UU.",
+        "garantia": "Marco de Privacidad de Datos UE-EE. UU. y cláusulas contractuales tipo",
+        "dominios": [
+          "static.cloudflareinsights.com",
+          "cloudflareinsights.com"
+        ]
       }
     ],
     "note": "Plazos y encargados de la política de privacidad (skill rgpd-tecnico-cliente). Los mismos que config/rgpd.json de la plantilla C. servicio: alojamiento, copias, email, pagos, facturacion, medicion, automatizaciones, mensajeria, mantenimiento, otro. pais: dónde trata los datos; fuera del EEE, garantia obligatoria (comprobarla en el contrato o la web del proveedor el día que se rellena). dominios (opcional): dominios desde los que ese proveedor sirve recursos a la web (p. ej. un CDN de imágenes); el resto de recursos de terceros los rechaza tools/check.py."

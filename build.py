@@ -86,6 +86,13 @@ for _v, _re, _name in ((MED_GA4, r"G-[A-Z0-9]{4,20}", "ga4"), (MED_ADS, r"AW-\d{
     if _v and not re.fullmatch(_re, _v):
         sys.exit(f"ERROR: site.json > medicion.{_name} no válido: {_v}")
 MED_ON = bool(MED_GA4 or MED_ADS or MED_META)
+# Contador de visitas sin cookies (Cloudflare Web Analytics): no guarda nada en el dispositivo ni identifica a nadie, así que no
+# activa el aviso de cookies. El token lo da Cloudflare al añadir el sitio. Cloudflare va en privacidad.encargados (servicio «medicion»,
+# dominios static.cloudflareinsights.com y cloudflareinsights.com) para que la política lo diga y check.py permita el script.
+MED_CF = (MED.get("cloudflare") or "").strip()
+if MED_CF and not re.fullmatch(r"[0-9a-f]{32}", MED_CF):
+    sys.exit(f"ERROR: site.json > medicion.cloudflare no válido (32 caracteres hexadecimales): {MED_CF}")
+CF_BEACON = (f'<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{{"token": "{MED_CF}"}}\'></script>\n' if MED_CF else "")
 # Remarketing (skill campanas-ads-cliente): mostrar anuncios a quien visitó la web es una finalidad distinta de medir; solo si se pide aquí,
 # y entonces el aviso de cookies, la política de cookies y la privacidad lo dicen. Sin Google Ads ni Meta no tiene sentido.
 MED_RMK = MED.get("remarketing") is True
@@ -1133,6 +1140,11 @@ def ld_json(j: dict) -> str:
     return json.dumps(j, ensure_ascii=False).replace("<", "\\u003c")
 
 
+if MED_CF and not any("cloudflareinsights.com" in (e.get("dominios") or []) for e in ENCARGADOS):
+    sys.exit("ERROR: site.json > medicion.cloudflare necesita a Cloudflare en privacidad.encargados (servicio «medicion», "
+             "dominios static.cloudflareinsights.com y cloudflareinsights.com)")
+
+
 def head(*, lang: str, title: str, desc: str, url: str, alts: dict, og_type="website",
          jsonld: list | None = None, noindex=False, image: str | None = None) -> str:
     canonical = SITE_URL + url
@@ -1165,7 +1177,7 @@ def head(*, lang: str, title: str, desc: str, url: str, alts: dict, og_type="web
 {app_head()}<style>{brand_css()}</style>
 <link rel="stylesheet" href="/style.css?v={CSS_V}">
 {ld}
-</head>"""
+{CF_BEACON}</head>"""
 
 
 def app_head() -> str:
@@ -1647,6 +1659,13 @@ def legal_html(lang: str) -> tuple[str, str]:
         crm_en.append("<p><strong>If you write to us on WhatsApp.</strong> We process your number, profile name and what you write in order to reply "
                       "(Art. 6(1)(b) GDPR, or your consent for general enquiries). WhatsApp is a Meta service with its own terms. "
                       "Do not send bank, health or other sensitive data through it.</p>")
+    if MED_CF:
+        crm_es.append("<p><strong>Estadísticas de visitas.</strong> Contamos las visitas a esta web de forma agregada (páginas vistas, de qué web llegas, "
+                      "país y tipo de dispositivo) con Cloudflare Web Analytics, sin cookies ni nada guardado en tu dispositivo y sin identificarte. "
+                      "Nos sirve para saber qué contenidos interesan (art. 6.1.f RGPD, interés legítimo).</p>")
+        crm_en.append("<p><strong>Visit statistics.</strong> We count visits to this website in aggregate (pages viewed, which site you came from, "
+                      "country and device type) with Cloudflare Web Analytics, without cookies or anything stored on your device and without "
+                      "identifying you. It tells us which content is useful (Art. 6(1)(f) GDPR, legitimate interest).</p>")
     if PRES.get("trabajos"):
         crm_es.append("<p><strong>Formulario de presupuesto.</strong> No envía ni guarda nada en esta web: prepara en tu navegador un mensaje con lo que "
                       "escribes y eres tú quien lo manda por WhatsApp o por email. Si nos lo mandas, trataremos esos datos (nombre, pueblo, el trabajo y lo que "

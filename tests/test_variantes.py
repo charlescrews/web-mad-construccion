@@ -205,6 +205,27 @@ class Generacion(unittest.TestCase):
         self.assertEqual(h.count('id="alicatados"'), 1)
         self.assertIn('id="alicatados-2"', h)
 
+    def test_contador_de_visitas_sin_cookies(self):
+        import json
+        s = sitio()
+        self.addCleanup(s.cleanup)
+        cfg = json.loads((s.dir / "site.json").read_text(encoding="utf-8"))
+        cfg.setdefault("medicion", {})["cloudflare"] = "0123456789abcdef0123456789abcdef"
+        (s.dir / "site.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+        code, out = s.build()
+        self.assertNotEqual(code, 0)
+        self.assertIn("necesita a Cloudflare en privacidad.encargados", out)
+        cfg.setdefault("privacidad", {}).setdefault("encargados", []).append(
+            {"servicio": "medicion", "nombre": "Cloudflare, Inc.", "pais": "EE. UU.", "garantia": "Marco de Privacidad de Datos UE-EE. UU.",
+             "dominios": ["static.cloudflareinsights.com", "cloudflareinsights.com"]})
+        (s.dir / "site.json").write_text(json.dumps(cfg, ensure_ascii=False), encoding="utf-8")
+        code, out = s.build()
+        self.assertEqual(code, 0, out)
+        h = s.read("index.html")
+        self.assertIn('<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{"token": "0123456789abcdef0123456789abcdef"}\'></script>', h)
+        self.assertNotIn("data-consent-open", h)  # sin cookies: no hay aviso ni «Configurar cookies»
+        self.assertIn("Cloudflare Web Analytics, sin cookies", s.read("privacidad/index.html"))
+
     def test_barra_movil_con_llamar_y_whatsapp(self):
         co = {**_company(), "whatsapp": "+34 600 000 002"}
         h = self.build_ok(company=co, barra_movil={"activa": True}).read("contacto/index.html")
